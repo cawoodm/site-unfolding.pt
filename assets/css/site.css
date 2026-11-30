@@ -89,7 +89,7 @@
   .md-hero h1 { @apply font-serif text-3xl font-bold text-white; }
   .md-hero p + p { @apply mt-4; }
 
-  .md-welcome h2 { @apply mt-8 mb-3 text-xl tracking-wider text-secondary; }
+  .md-welcome h2 { @apply mt-8 mb-3 text-xl tracking-wider text-primary; }
   .md-welcome h2:first-child { @apply mt-0; }
   .md-welcome p { @apply mb-4; }
 

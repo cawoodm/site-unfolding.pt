@@ -46,13 +46,12 @@
           {{ partial "cms-block.html" "HERO.md" }}
         </div>
       </div>
-      <a href="#welcome" aria-label="{{ T "scroll_label" }}" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white focus-visible:outline-2 focus-visible:outline-white"><svg class="w-10" viewBox="0 -288 320 170" fill="currentColor" aria-hidden="true"><path d="M301 -288l19 21l-160 171l-160 -171l19 -21l141 150z"/></svg></a>
     </section>
 
     <section id="welcome" class="relative bg-secondary pb-16">
       <div class="mx-auto max-w-6xl px-4">
         <img src="{{ "images/about-1600.webp" | relURL }}" srcset="{{ "images/about-576.webp" | relURL }} 576w, {{ "images/about-976.webp" | relURL }} 976w, {{ "images/about-1600.webp" | relURL }} 1600w" sizes="(min-width: 1152px) 1152px, 100vw" alt="{{ T "welcome_image_alt" }}" loading="lazy" class="aspect-[3/2] w-full rounded-2xl object-cover md:aspect-[2/1]">
-        <div class="relative -mt-12 rounded-2xl bg-white p-6 shadow-lg md:-mt-20 md:p-14">
+        <div class="mt-8 rounded-2xl bg-sand p-6 text-primary shadow-lg md:mt-12 md:p-14">
           <div class="md-welcome mx-auto max-w-3xl text-[15px]">
           {{ partial "cms-block.html" "WELCOME.md" }}
           </div>
